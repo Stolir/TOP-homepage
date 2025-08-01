@@ -55,7 +55,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 h1 {
-  font-size: 2em;
+  font-size: 2rem;
 }
 
 p {
@@ -65,29 +65,23 @@ p {
 
 .about {
   display: flex;
+  width: 100%;
   flex-direction: column;
-  justify-content: center;
+  align-items: center;
   gap: 1rem;
 }
 
 .about-container {
   padding: 0.7rem;
+  margin-top: 1rem;
 }
 
 .personal-photo {
   padding: 0 1.5rem;
 }
 
-.about-text-container {
-  max-width: 50%;
-}
-
-.about-container h1 {
-  text-align: center;
-}
-
-.about-container p {
-  text-align: center;
+.personal-photo img {
+  width: 100%;
 }
 
 .socials {
@@ -102,13 +96,12 @@ p {
   width: 30px;
 }
 
-@media (min-width: 768px) {
-  .about {
-    flex-direction: row;
-    padding: 2rem;
-    gap: 1rem;
-  }
+.about-container h1 {
+  text-align: center;
+}
 
+.about-container p {
+  text-align: center;
 }
 
 .work-container {
@@ -169,6 +162,64 @@ footer .socials svg {
 footer {
  text-align: center;
 }
+
+@media (max-width: 767px) {
+  .personal-photo img {
+    width: 100%;
+    max-width: 400px;
+  }
+  .about-text-container {
+    max-width: 630px;
+    /* display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center; */
+  }
+}
+
+@media (min-width: 768px) {
+  .about {
+    flex-direction: row;
+    padding: 2rem;
+    gap: 1rem;
+    align-items: center;
+    justify-content: center;
+  }
+  .about-text-container {
+    max-width: 50%;
+  }
+  .about-text-container h1  {
+    font-size: 1.7rem;
+  }
+  .about-text-container p  {
+    font-size: 1.4rem;
+  }
+  .about-container h1 {
+    text-align: left;
+  }
+  .personal-photo img {
+    width: 100%;
+    max-width: 400px;
+  }
+  .about-container p {
+    text-align: left;
+  }
+}
+
+@media (min-width: 1024px) {
+  /* .about-container {
+    padding: 0 5rem;
+  } */
+
+  .personal-photo img {
+    min-width: 400px;
+  }
+
+  .about-text-container {
+    max-width: 560px;
+  }
+}
+
 
 
 /* background pattern */
